@@ -1,0 +1,27 @@
+{
+  "name": "fixture-crm",
+  "displayName": "Fixture CRM",
+  "version": "1.0.0",
+  "description": "AI-native, self-updating CRM for startups. Find new customers and leads, prep for meetings, log call recaps, and review your sales pipeline in Fixture from Claude.",
+  "author": {
+    "name": "Fixture, Inc.",
+    "email": "support@fixture.app",
+    "url": "https://www.fixture.ai"
+  },
+  "homepage": "https://www.fixture.ai/learn/integrations/claude",
+  "privacyPolicyUrl": "https://www.fixture.ai/privacy",
+  "license": "MIT",
+  "keywords": [
+    "crm",
+    "sales",
+    "prospecting",
+    "lead generation",
+    "sales pipeline",
+    "meeting prep",
+    "call notes",
+    "deal tracking",
+    "account research",
+    "founder-led sales",
+    "fixture"
+  ]
+}
