@@ -13,3 +13,13 @@ The directory follows the `stable` branch, and every commit on it becomes a new 
 3. Merge `main` into `stable`.
 
 The skills call tools on Fixture's MCP server at `https://api.fixture.app/api/mcp`. When a tool name or action changes there, update the skills in the same release.
+
+## Gemini CLI
+
+`gemini-extension.json` at the repository root makes the same MCP server installable as a Gemini CLI extension:
+
+```sh
+gemini extensions install https://github.com/fixture-inc/claude-plugin
+```
+
+The Gemini CLI gallery finds it through the `gemini-cli-extension` topic on this repository. It is outside `fixture-crm/`, so Anthropic's directory ignores it.

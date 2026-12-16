@@ -1,0 +1,10 @@
+{
+  "name": "fixture-crm",
+  "version": "1.0.0",
+  "description": "AI-native CRM for startups. Search and update accounts, contacts, deals, leads, tasks, pipelines, and meetings in Fixture from Gemini CLI.",
+  "mcpServers": {
+    "fixture": {
+      "httpUrl": "https://api.fixture.app/api/mcp"
+    }
+  }
+}
